@@ -2,7 +2,7 @@
 
 Desenvolvo sistemas web sob medida para pequenos negócios, do banco de dados à tela, e cuido também da publicação. Sou o criador da **ICKA**, uma plataforma de software para pequenas empresas.
 
-**Disponível para projetos freelance.**
+**Disponível para projetos freelance:** [patrickmf204@icloud.com](mailto:patrickmf204@icloud.com)
 
 ## O que eu faço
 
@@ -30,3 +30,7 @@ O código é privado, por ser de clientes ou de produtos próprios. Posso aprese
 - **Servidor:** Node.js, Fastify, Prisma, Drizzle
 - **Banco de dados:** PostgreSQL
 - **Testes e publicação:** Vitest, Playwright, Docker, Linux
+
+## Contato
+
+Conte o que você precisa resolver: [patrickmf204@icloud.com](mailto:patrickmf204@icloud.com)
