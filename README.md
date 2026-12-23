@@ -44,7 +44,7 @@ A sua stack não está na lista? Me escreva mesmo assim.
 
 O código é privado, por ser de clientes ou de produtos próprios. Posso apresentar os projetos em uma conversa.
 
-<img src="assets/projetos/app.svg" width="260" alt="App náutico para iPhone e Android, com sistema web"> <img src="assets/projetos/icka.svg" width="260" alt="ICKA, plataforma própria"> <img src="assets/projetos/marinas.svg" width="260" alt="Agenda para marinas, com fila do dia na TV"> <img src="assets/projetos/deposito.svg" width="260" alt="Gestão de depósito de bebidas: vendas, estoque e caixa"> <img src="assets/projetos/simulados.svg" width="260" alt="Simulados náuticos, plataforma de estudo"> <img src="assets/projetos/getdeck.svg" width="260" alt="getdeck, aplicativo desktop próprio">
+<img src="assets/projetos/terminal.svg" width="800" alt="Projetos: app-nautico, iPhone e Android; associacao-nautica, sistema web; icka, plataforma própria; agenda-marinas, web e painel de TV; deposito-bebidas, vendas, estoque e caixa; simulados-nauticos, plataforma de estudo; getdeck, aplicativo desktop próprio">
 
 ## Contato
 
