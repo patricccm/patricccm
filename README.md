@@ -1,5 +1,3 @@
-# 👋 Olá, eu sou o Patrick
-
 Sou desenvolvedor full stack e criador da **ICKA**, uma plataforma de software para pequenas empresas. Faço sites, sistemas e aplicativos para **iPhone, Android, web e desktop**.
 
 - **Disponível para projetos freelance, em qualquer stack**
