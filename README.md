@@ -16,7 +16,7 @@ Sou desenvolvedor full stack e criador da **ICKA**, uma plataforma de software p
 
 **Celular**
 
-![React Native](assets/selos/react-native.svg) ![Expo](assets/selos/expo.svg) ![Capacitor](assets/selos/capacitor.svg) ![iOS](assets/selos/ios.svg) ![Android](assets/selos/android.svg)
+![React Native](assets/selos/react-native.svg) ![Expo](assets/selos/expo.svg) ![Capacitor](assets/selos/capacitor.svg) ![iOS](assets/selos/ios.svg) ![Android](assets/selos/android.svg) ![Swift](assets/selos/swift.svg) ![Flutter](assets/selos/flutter.svg)
 
 **Interface**
 
@@ -24,11 +24,11 @@ Sou desenvolvedor full stack e criador da **ICKA**, uma plataforma de software p
 
 **Servidor e dados**
 
-![Node.js](assets/selos/node-js.svg) ![Fastify](assets/selos/fastify.svg) ![PostgreSQL](assets/selos/postgresql.svg) ![Neon](assets/selos/neon.svg) ![Prisma](assets/selos/prisma.svg) ![Drizzle](assets/selos/drizzle.svg) ![Zod](assets/selos/zod.svg) ![Swagger](assets/selos/swagger.svg)
+![Node.js](assets/selos/node-js.svg) ![Fastify](assets/selos/fastify.svg) ![Python](assets/selos/python.svg) ![C#](assets/selos/csharp.svg) ![Rust](assets/selos/rust.svg) ![PostgreSQL](assets/selos/postgresql.svg) ![Neon](assets/selos/neon.svg) ![Supabase](assets/selos/supabase.svg) ![MySQL](assets/selos/mysql.svg) ![SQLite](assets/selos/sqlite.svg) ![Prisma](assets/selos/prisma.svg) ![Drizzle](assets/selos/drizzle.svg) ![Zod](assets/selos/zod.svg) ![Swagger](assets/selos/swagger.svg)
 
 **Testes e publicação**
 
-![Vitest](assets/selos/vitest.svg) ![Testing Library](assets/selos/testing-library.svg) ![Playwright](assets/selos/playwright.svg) ![ESLint](assets/selos/eslint.svg) ![Docker](assets/selos/docker.svg) ![Caddy](assets/selos/caddy.svg) ![Linux](assets/selos/linux.svg) ![Git](assets/selos/git.svg) ![GitHub Actions](assets/selos/github-actions.svg)
+![Vitest](assets/selos/vitest.svg) ![Testing Library](assets/selos/testing-library.svg) ![Playwright](assets/selos/playwright.svg) ![ESLint](assets/selos/eslint.svg) ![Docker](assets/selos/docker.svg) ![Caddy](assets/selos/caddy.svg) ![Vercel](assets/selos/vercel.svg) ![Cloudflare](assets/selos/cloudflare.svg) ![Linux](assets/selos/linux.svg) ![Git](assets/selos/git.svg) ![GitHub Actions](assets/selos/github-actions.svg)
 
 **Inteligência artificial**
 
@@ -36,7 +36,7 @@ Sou desenvolvedor full stack e criador da **ICKA**, uma plataforma de software p
 
 ## Também aceito projetos em
 
-![Python](assets/selos/python.svg) ![Django](assets/selos/django.svg) ![FastAPI](assets/selos/fastapi.svg) ![Flask](assets/selos/flask.svg) ![PHP](assets/selos/php.svg) ![Laravel](assets/selos/laravel.svg) ![WordPress](assets/selos/wordpress.svg) ![Java](assets/selos/java.svg) ![Spring Boot](assets/selos/spring-boot.svg) ![Kotlin](assets/selos/kotlin.svg) ![Swift](assets/selos/swift.svg) ![Flutter](assets/selos/flutter.svg) ![Dart](assets/selos/dart.svg) ![C#](assets/selos/csharp.svg) ![.NET](assets/selos/dotnet.svg) ![Go](assets/selos/go.svg) ![Ruby on Rails](assets/selos/ruby-on-rails.svg) ![Rust](assets/selos/rust.svg) ![Vue.js](assets/selos/vue-js.svg) ![Nuxt](assets/selos/nuxt.svg) ![Angular](assets/selos/angular.svg) ![Svelte](assets/selos/svelte.svg) ![Astro](assets/selos/astro.svg) ![NestJS](assets/selos/nestjs.svg) ![Express](assets/selos/express.svg) ![GraphQL](assets/selos/graphql.svg) ![MySQL](assets/selos/mysql.svg) ![MongoDB](assets/selos/mongodb.svg) ![Redis](assets/selos/redis.svg) ![SQLite](assets/selos/sqlite.svg) ![Supabase](assets/selos/supabase.svg) ![Firebase](assets/selos/firebase.svg) ![Shopify](assets/selos/shopify.svg) ![Vercel](assets/selos/vercel.svg) ![Cloudflare](assets/selos/cloudflare.svg) ![AWS](assets/selos/aws.svg)
+![Django](assets/selos/django.svg) ![FastAPI](assets/selos/fastapi.svg) ![Flask](assets/selos/flask.svg) ![PHP](assets/selos/php.svg) ![Laravel](assets/selos/laravel.svg) ![WordPress](assets/selos/wordpress.svg) ![Java](assets/selos/java.svg) ![Spring Boot](assets/selos/spring-boot.svg) ![Kotlin](assets/selos/kotlin.svg) ![Dart](assets/selos/dart.svg) ![.NET](assets/selos/dotnet.svg) ![Go](assets/selos/go.svg) ![Ruby on Rails](assets/selos/ruby-on-rails.svg) ![Vue.js](assets/selos/vue-js.svg) ![Nuxt](assets/selos/nuxt.svg) ![Angular](assets/selos/angular.svg) ![Svelte](assets/selos/svelte.svg) ![Astro](assets/selos/astro.svg) ![NestJS](assets/selos/nestjs.svg) ![Express](assets/selos/express.svg) ![GraphQL](assets/selos/graphql.svg) ![MongoDB](assets/selos/mongodb.svg) ![Redis](assets/selos/redis.svg) ![Firebase](assets/selos/firebase.svg) ![Shopify](assets/selos/shopify.svg) ![AWS](assets/selos/aws.svg)
 
 A sua stack não está na lista? Me escreva mesmo assim.
 
